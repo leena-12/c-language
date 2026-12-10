@@ -1,20 +1,22 @@
 #include <stdio.h>
 
-int main()
+#define SIZE 5
+
+int main(void)
 {
-    int arr[5];
+    int arr[SIZE];
     int *start, *end;
     int temp, i;
 
-    printf("Enter 5 numbers:\n");
+    printf("Enter %d numbers:\n", SIZE);
 
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < SIZE; i++)
     {
         scanf("%d", &arr[i]);
     }
 
     start = arr;
-    end = arr + 4;
+    end = arr + SIZE - 1;
 
     while (start < end)
     {
@@ -28,10 +30,12 @@ int main()
 
     printf("Reversed array:\n");
 
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < SIZE; i++)
     {
         printf("%d ", arr[i]);
     }
+
+    printf("\n");
 
     return 0;
 }
