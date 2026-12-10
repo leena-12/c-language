@@ -1,13 +1,15 @@
 #include <stdio.h>
 
-int main()
+#define SIZE 5
+
+int main(void)
 {
-    int arr[5];
+    int arr[SIZE];
     int i, search, found = 0;
 
-    printf("Enter 5 numbers:\n");
+    printf("Enter %d numbers:\n", SIZE);
 
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < SIZE; i++)
     {
         scanf("%d", &arr[i]);
     }
@@ -15,7 +17,7 @@ int main()
     printf("Enter number to search: ");
     scanf("%d", &search);
 
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < SIZE; i++)
     {
         if (arr[i] == search)
         {
